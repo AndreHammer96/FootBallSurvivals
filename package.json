@@ -1,0 +1,15 @@
+{
+  "name": "football-survivors",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "build": "node build.js",
+    "railway:check": "npm test && npm run build"
+  }
+}

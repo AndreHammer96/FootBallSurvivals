@@ -1,0 +1,20 @@
+{
+  "ouro": {
+    "name": [
+      "Uniforme de ouro",
+      "Golden kit"
+    ],
+    "colors": {
+      "shirt": "#ffcc00"
+    }
+  },
+  "retro": {
+    "name": [
+      "Uniforme retrô",
+      "Retro kit"
+    ],
+    "colors": {
+      "shirt": "#f1e3c6"
+    }
+  }
+}

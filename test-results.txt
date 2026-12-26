@@ -1,0 +1,470 @@
+
+> test
+> node --test
+
+TAP version 13
+# Subtest: evento sem dano falha no primeiro golpe e conclui se ileso
+ok 1 - evento sem dano falha no primeiro golpe e conclui se ileso
+  ---
+  duration_ms: 1.649217
+  type: 'test'
+  ...
+# Subtest: no infinito a vida cresce com o nível
+ok 2 - no infinito a vida cresce com o nível
+  ---
+  duration_ms: 0.214975
+  type: 'test'
+  ...
+# Subtest: XP de abate colado no jogador fica visível antes de ser coletada
+ok 3 - XP de abate colado no jogador fica visível antes de ser coletada
+  ---
+  duration_ms: 6.158248
+  type: 'test'
+  ...
+# Subtest: chefão só surge depois de reunir os inimigos
+ok 4 - chefão só surge depois de reunir os inimigos
+  ---
+  duration_ms: 1.103234
+  type: 'test'
+  ...
+# Subtest: navegação principal mantém apenas as abas solicitadas
+ok 5 - navegação principal mantém apenas as abas solicitadas
+  ---
+  duration_ms: 0.899637
+  type: 'test'
+  ...
+# Subtest: Covenants renderiza painel visual e mantém os toggles funcionais
+ok 6 - Covenants renderiza painel visual e mantém os toggles funcionais
+  ---
+  duration_ms: 0.199251
+  type: 'test'
+  ...
+# Subtest: 10 modificadores acumulam dificuldade e recompensa
+ok 7 - 10 modificadores acumulam dificuldade e recompensa
+  ---
+  duration_ms: 2.296093
+  type: 'test'
+  ...
+# Subtest: 15 combinações e infusões nos níveis 5 e 10
+ok 8 - 15 combinações e infusões nos níveis 5 e 10
+  ---
+  duration_ms: 2.199097
+  type: 'test'
+  ...
+# Subtest: queimadura mata e gera XP; eletricidade salta
+ok 9 - queimadura mata e gera XP; eletricidade salta
+  ---
+  duration_ms: 3.734452
+  type: 'test'
+  ...
+# Subtest: diagonal normalizada e teclas duplicadas
+ok 10 - diagonal normalizada e teclas duplicadas
+  ---
+  duration_ms: 0.797372
+  type: 'test'
+  ...
+# Subtest: joystick limitado a 1
+ok 11 - joystick limitado a 1
+  ---
+  duration_ms: 0.11226
+  type: 'test'
+  ...
+# Subtest: não sai do campo
+ok 12 - não sai do campo
+  ---
+  duration_ms: 0.687006
+  type: 'test'
+  ...
+# Subtest: colide com pneu e trave
+ok 13 - colide com pneu e trave
+  ---
+  duration_ms: 0.189826
+  type: 'test'
+  ...
+# Subtest: jogador corre, anda e para
+ok 14 - jogador corre, anda e para
+  ---
+  duration_ms: 0.339352
+  type: 'test'
+  ...
+# Subtest: câmera segue e respeita a borda; desenho executa
+ok 15 - câmera segue e respeita a borda; desenho executa
+  ---
+  duration_ms: 2.810228
+  type: 'test'
+  ...
+# Subtest: habilidades, melhorias e personagens têm inglês
+ok 16 - habilidades, melhorias e personagens têm inglês
+  ---
+  duration_ms: 1.257366
+  type: 'test'
+  ...
+# Subtest: cinco vidas, invulnerabilidade e morte
+ok 17 - cinco vidas, invulnerabilidade e morte
+  ---
+  duration_ms: 1.006328
+  type: 'test'
+  ...
+# Subtest: chute derrota inimigo e emite XP
+ok 18 - chute derrota inimigo e emite XP
+  ---
+  duration_ms: 3.383814
+  type: 'test'
+  ...
+# Subtest: pool limitado e reutilizado; spawn longe do jogador
+ok 19 - pool limitado e reutilizado; spawn longe do jogador
+  ---
+  duration_ms: 0.964494
+  type: 'test'
+  ...
+# Subtest: fórmula de XP e coleta sobe de nível
+ok 20 - fórmula de XP e coleta sobe de nível
+  ---
+  duration_ms: 1.650509
+  type: 'test'
+  ...
+# Subtest: coração recupera uma vida
+ok 21 - coração recupera uma vida
+  ---
+  duration_ms: 0.22541
+  type: 'test'
+  ...
+# Subtest: três opções, sem repetir e sem as que estão no máximo
+ok 22 - três opções, sem repetir e sem as que estão no máximo
+  ---
+  duration_ms: 0.692004
+  type: 'test'
+  ...
+# Subtest: níveis até 10 e combinação exige 5 + 5
+ok 23 - níveis até 10 e combinação exige 5 + 5
+  ---
+  duration_ms: 2.995577
+  type: 'test'
+  ...
+# Subtest: chute causa dano
+ok 24 - chute causa dano
+  ---
+  duration_ms: 3.390674
+  type: 'test'
+  ...
+# Subtest: chuva causa dano
+ok 25 - chuva causa dano
+  ---
+  duration_ms: 2.58536
+  type: 'test'
+  ...
+# Subtest: corpo causa dano
+ok 26 - corpo causa dano
+  ---
+  duration_ms: 0.678914
+  type: 'test'
+  ...
+# Subtest: carrinho causa dano
+ok 27 - carrinho causa dano
+  ---
+  duration_ms: 0.81557
+  type: 'test'
+  ...
+# Subtest: bicicleta causa dano
+ok 28 - bicicleta causa dano
+  ---
+  duration_ms: 0.529348
+  type: 'test'
+  ...
+# Subtest: drible causa dano
+ok 29 - drible causa dano
+  ---
+  duration_ms: 0.823241
+  type: 'test'
+  ...
+# Subtest: bomba causa dano
+ok 30 - bomba causa dano
+  ---
+  duration_ms: 0.932326
+  type: 'test'
+  ...
+# Subtest: reposicao causa dano
+ok 31 - reposicao causa dano
+  ---
+  duration_ms: 1.503608
+  type: 'test'
+  ...
+# Subtest: bumerangue causa dano
+ok 32 - bumerangue causa dano
+  ---
+  duration_ms: 1.162043
+  type: 'test'
+  ...
+# Subtest: giratorio causa dano
+ok 33 - giratorio causa dano
+  ---
+  duration_ms: 1.076444
+  type: 'test'
+  ...
+# Subtest: fantasma causa dano
+ok 34 - fantasma causa dano
+  ---
+  duration_ms: 0.625093
+  type: 'test'
+  ...
+# Subtest: garras causa dano
+ok 35 - garras causa dano
+  ---
+  duration_ms: 0.441196
+  type: 'test'
+  ...
+# Subtest: magnetica causa dano
+ok 36 - magnetica causa dano
+  ---
+  duration_ms: 0.974009
+  type: 'test'
+  ...
+# Subtest: mascote causa dano
+ok 37 - mascote causa dano
+  ---
+  duration_ms: 0.786176
+  type: 'test'
+  ...
+# Subtest: defesa absorve dano
+ok 38 - defesa absorve dano
+  ---
+  duration_ms: 0.310829
+  type: 'test'
+  ...
+# Subtest: mini boss na etapa 3 e boss final aos 10 minutos
+ok 39 - mini boss na etapa 3 e boss final aos 10 minutos
+  ---
+  duration_ms: 1.26656
+  type: 'test'
+  ...
+# Subtest: todos os inimigos das ondas existem e atualizam
+ok 40 - todos os inimigos das ondas existem e atualizam
+  ---
+  duration_ms: 23.893861
+  type: 'test'
+  ...
+# Subtest: derrotar o boss final gera uma única vitória
+ok 41 - derrotar o boss final gera uma única vitória
+  ---
+  duration_ms: 5.020942
+  type: 'test'
+  ...
+# Subtest: boss muda de fase
+ok 42 - boss muda de fase
+  ---
+  duration_ms: 0.50395
+  type: 'test'
+  ...
+# Subtest: save persiste, desbloqueia e tolera falha
+ok 43 - save persiste, desbloqueia e tolera falha
+  ---
+  duration_ms: 1.300471
+  type: 'test'
+  ...
+# Subtest: três mapas com chefões próprios e todos os tipos válidos
+ok 44 - três mapas com chefões próprios e todos os tipos válidos
+  ---
+  duration_ms: 9.644365
+  type: 'test'
+  ...
+# Subtest: dificuldade altera valores sem mudar os dados originais
+ok 45 - dificuldade altera valores sem mudar os dados originais
+  ---
+  duration_ms: 0.330659
+  type: 'test'
+  ...
+# Subtest: cada ciclo fica mais difícil e conta os concluídos
+ok 46 - cada ciclo fica mais difícil e conta os concluídos
+  ---
+  duration_ms: 1.772122
+  type: 'test'
+  ...
+# Subtest: recorde guarda o maior valor
+ok 47 - recorde guarda o maior valor
+  ---
+  duration_ms: 0.776982
+  type: 'test'
+  ...
+# Subtest: contratar e melhorar gastam moedas e persistem
+ok 48 - contratar e melhorar gastam moedas e persistem
+  ---
+  duration_ms: 1.953416
+  type: 'test'
+  ...
+# Subtest: melhorias não alteram o personagem original
+ok 49 - melhorias não alteram o personagem original
+  ---
+  duration_ms: 0.439943
+  type: 'test'
+  ...
+# Subtest: os quatro itens aplicam efeito e expiram
+ok 50 - os quatro itens aplicam efeito e expiram
+  ---
+  duration_ms: 2.06194
+  type: 'test'
+  ...
+# Subtest: sem WebAudio o jogo segue sem som
+ok 51 - sem WebAudio o jogo segue sem som
+  ---
+  duration_ms: 0.280673
+  type: 'test'
+  ...
+# Subtest: bolona suga toda a XP do mapa
+ok 52 - bolona suga toda a XP do mapa
+  ---
+  duration_ms: 2.780423
+  type: 'test'
+  ...
+# Subtest: todos os objetivos iniciam e expiram sem erro
+ok 53 - todos os objetivos iniciam e expiram sem erro
+  ---
+  duration_ms: 4.372504
+  type: 'test'
+  ...
+# Subtest: concluir dá 3 níveis sem gastar XP
+ok 54 - concluir dá 3 níveis sem gastar XP
+  ---
+  duration_ms: 1.271227
+  type: 'test'
+  ...
+# Subtest: o HTML gerado compila sem erros
+ok 55 - o HTML gerado compila sem erros
+  ---
+  duration_ms: 487.091298
+  type: 'test'
+  ...
+# Subtest: ESC nas configurações retorna à pausa sem retomar a partida
+ok 56 - ESC nas configurações retorna à pausa sem retomar a partida
+  ---
+  duration_ms: 0.90804
+  type: 'test'
+  ...
+# Subtest: configurações abertas durante a pausa recriam o botão Voltar à pausa
+ok 57 - configurações abertas durante a pausa recriam o botão Voltar à pausa
+  ---
+  duration_ms: 0.154152
+  type: 'test'
+  ...
+# Subtest: abrir configurações não deixa botão de retorno obsoleto no painel
+ok 58 - abrir configurações não deixa botão de retorno obsoleto no painel
+  ---
+  duration_ms: 0.151718
+  type: 'test'
+  ...
+# Subtest: poder próprio por personagem
+ok 59 - poder próprio por personagem
+  ---
+  duration_ms: 1.028702
+  type: 'test'
+  ...
+# Subtest: novo poder só nos níveis 5, 10 e 15, no máximo 4
+ok 60 - novo poder só nos níveis 5, 10 e 15, no máximo 4
+  ---
+  duration_ms: 1.429305
+  type: 'test'
+  ...
+# Subtest: estados, recompensa única e persistência
+ok 61 - estados, recompensa única e persistência
+  ---
+  duration_ms: 1.940417
+  type: 'test'
+  ...
+# Subtest: cadastro JSON válido e erros detectados
+ok 62 - cadastro JSON válido e erros detectados
+  ---
+  duration_ms: 2.044434
+  type: 'test'
+  ...
+# Subtest: sorteio de raridade e valores
+ok 63 - sorteio de raridade e valores
+  ---
+  duration_ms: 0.589129
+  type: 'test'
+  ...
+# Subtest: melhoria própria do poder só aparece para o tipo compatível
+ok 64 - melhoria própria do poder só aparece para o tipo compatível
+  ---
+  duration_ms: 1.081511
+  type: 'test'
+  ...
+# Subtest: sempre há uma carta de nível de poder, sem repetir
+ok 65 - sempre há uma carta de nível de poder, sem repetir
+  ---
+  duration_ms: 1.748336
+  type: 'test'
+  ...
+# Subtest: seis raridades oficiais com pesos de sorteio totalizando 100%
+ok 66 - seis raridades oficiais com pesos de sorteio totalizando 100%
+  ---
+  duration_ms: 0.231829
+  type: 'test'
+  ...
+# Subtest: carta trancada volta no próximo nível com raridade e bônus superiores
+ok 67 - carta trancada volta no próximo nível com raridade e bônus superiores
+  ---
+  duration_ms: 0.526774
+  type: 'test'
+  ...
+# Subtest: destrancar carta devolve a carga de reserva
+ok 68 - destrancar carta devolve a carga de reserva
+  ---
+  duration_ms: 0.137747
+  type: 'test'
+  ...
+# Subtest: tela de resultados reúne estatísticas, feitiços, pergaminhos e ações
+ok 69 - tela de resultados reúne estatísticas, feitiços, pergaminhos e ações
+  ---
+  duration_ms: 2.43996
+  type: 'test'
+  ...
+# Subtest: vitória e derrota abrem resultados; só vitória permite modo infinito
+ok 70 - vitória e derrota abrem resultados; só vitória permite modo infinito
+  ---
+  duration_ms: 0.461115
+  type: 'test'
+  ...
+# Subtest: chefão não avança o ciclo automaticamente antes de exibir resultados
+ok 71 - chefão não avança o ciclo automaticamente antes de exibir resultados
+  ---
+  duration_ms: 0.202886
+  type: 'test'
+  ...
+# Subtest: primeiro evento inicia aos 2 minutos e o próximo 2 minutos após o encerramento
+ok 72 - primeiro evento inicia aos 2 minutos e o próximo 2 minutos após o encerramento
+  ---
+  duration_ms: 2.304255
+  type: 'test'
+  ...
+# Subtest: 10 scrolls, três opções, sem repetir e zerados na nova partida
+ok 73 - 10 scrolls, três opções, sem repetir e zerados na nova partida
+  ---
+  duration_ms: 2.295502
+  type: 'test'
+  ...
+# Subtest: telas com [hidden] ficam realmente escondidas
+ok 74 - telas com [hidden] ficam realmente escondidas
+  ---
+  duration_ms: 1.570649
+  type: 'test'
+  ...
+# Subtest: 20 melhorias aplicam valores válidos e o reembolso devolve tudo
+ok 75 - 20 melhorias aplicam valores válidos e o reembolso devolve tudo
+  ---
+  duration_ms: 2.554323
+  type: 'test'
+  ...
+# Subtest: reescolha, bloqueio e reserva têm limite
+ok 76 - reescolha, bloqueio e reserva têm limite
+  ---
+  duration_ms: 1.14709
+  type: 'test'
+  ...
+1..76
+# tests 76
+# suites 0
+# pass 76
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 970.958228
