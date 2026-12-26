@@ -19,4 +19,3 @@ Treinamento; quests, skins e Covenants; português e inglês. Cadastros em `src/
 - Sem habilidade especial ativa por personagem, tipo Beam, nem item "guardar" entre partidas.
 - Só a validação de `upgrades.json` é automática.
 - APK Android não gerado.
-"# FootBallSurvivals" 
